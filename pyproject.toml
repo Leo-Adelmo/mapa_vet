@@ -34,7 +34,7 @@ line-length = 79
 
 [tool.ruff.lint]
 preview = true
-select = ['I', 'F', 'E', 'W', 'PL', 'PT']
+select = ["B", "E", "F", "I", "W"]
 
 [tool.ruff.format]
 preview = true

@@ -10,9 +10,7 @@ def _ensure_output_type_allowed_crs(
 ) -> _AllowedOutputCRS:
     """Ensure `output_crs` is an allowed `_AllowedOutputCRS` value."""
     if not isinstance(output_crs, _AllowedOutputCRS):
-        raise TypeError(
-            "output_crs must be an instance of _AllowedOutputCRS."
-        )
+        raise TypeError("output_crs must be an instance of _AllowedOutputCRS.")
     return output_crs
 
 
