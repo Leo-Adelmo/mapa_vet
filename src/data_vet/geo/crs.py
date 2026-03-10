@@ -8,6 +8,7 @@ from pyproj import CRS
 class _AllowedOutputCRS(StrEnum):
     """Allowed output CRS values enforced by business rules."""
 
+    SIRGAS_2000 = "EPSG:4674"
     LATLON = "EPSG:4326"
     METERS = "EPSG:3857"
 
